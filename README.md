@@ -9,13 +9,14 @@ An atmospheric adventure game made in 48 hours for Global Game Jam 2026. Dive in
 | | |
 |---|---|
 | **Role** | Developer, team of 5 (BP_Group) |
+| **Built with** | Unreal Engine |
 | **Platform** | Windows |
 | **Context** | Made in 48 hours for Global Game Jam 2026 |
 | **Released** | February 2026 |
 
 ## My contribution
 
-**Developer.** I worked on the game's code.
+**Developer.** I worked on the game's code in Unreal Engine.
 
 ## Screenshots
 
